@@ -29,6 +29,16 @@ Completed the Siemens Mobility Operations Industrial Engineer Job Simulation thr
 Successfully completed the Siemens Operations Industrial Engineer Job Simulation offered by Siemens Mobility through Forage.
 
 
+## Attached Documents
+
+This repository includes:
+
+1. Certificate of Completion issued by Siemens Mobility and Forage.
+2. PowerPoint presentation containing proposed layout improvements and recommendations.
+3. Excel worksheet used for analysis and evaluation.
+4. Documentation of key learnings and project outcome.
+
+
 
 
 ## Author
